@@ -1,0 +1,1 @@
+# LIBRO WIKI - explore_lite (Automatically scanning map)
