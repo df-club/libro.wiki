@@ -10,7 +10,7 @@ Libro 项目共含有 2 个有效包 —— libro_model 和 explore_lite（需�
 目前共有如下功能（launch 单层文件夹下的每个 launch 文件都可视为独立的功能）
 #### 自动建图（rrt.launch）
 ##### 介绍
-  自动建图主要依赖 explore_lite，由 AMCL 定位，move_base 导航，当执行该 launch 文件时，将自动对目前的环境进行建图，需要手动保存，更多详细信息请见[LIBRO WIKI - explore_lite (Automatically scanning map)]()
+  自动建图主要依赖 explore_lite，由 AMCL 定位，move_base 导航，当执行该 launch 文件时，将自动对目前的环境进行建图，需要手动保存，更多详细信息请见[LIBRO WIKI - explore_lite (Automatically scanning map)](https://github.com/df-club/libro/wiki/LIBRO-WIKI---explore_lite-(Automatically-scanning-map))
 ##### 使用
 ```bash
   $ roslaunch libro_model rrt.launch
