@@ -17,7 +17,7 @@ Libro 项目共含有 2 个有效包 —— libro_model 和 explore_lite（需�
 ```
 #### 手动建图（slam.launch）
 ##### 介绍
-  Libro 自动建图的功能主要基于gmapping开发，可以看作是自动建图的基础，自动建图的前身，主要分为建图（slam.launch）和键盘控制（libro_teleop.py）两部分
+  Libro 自动建图的功能主要基于gmapping开发，可以看作是自动建图的基础，自动建图的前身，主要分为建图（slam.launch）和键盘控制（libro_teleop.py）两部分，更多详细信息请见[LIBRO WIKI - slam.launch (Manually control the robot to scan the map)](https://github.com/df-club/libro/wiki/LIBRO-WIKI---slam.lauch-(Manually-control-the-robot-to-scan-the-map))
 ##### 使用
 ```bash
   $ roslaunch libro_model slam.launch
