@@ -5,7 +5,15 @@ Libro (Library Robot) 主要基于 ROS Melodic 开发，但是理论上可以在
 ### 项目构成
 Libro 项目共含有 2 个有效包 —— libro_model 和 explore_lite（需要说明的是，libro_model 依赖 explore_lite），其中 explore_lite 引用自现有的 package [explore_lite](http://wiki.ros.org/explore_lite)，特此说明。
 ## 详细介绍（在使用如下功能之前，需要先进行[准备工作](https://github.com/df-club/libro/wiki/Get-Started)）
+### 结构介绍
+### 功能介绍
 目前共有如下功能（launch 单层文件夹下的每个 launch 文件都可视为独立的功能）
-### 自动建图（rrt.launch）
-### 手动建图（slam.launch）
-### 自动导航（navigation.launch）
+#### 自动建图（rrt.launch）
+##### 介绍
+  自动建图主要依赖 explore_lite，由 AMCL 定位，move_base 导航，当执行该 launch 文件时，将自动对目前的环境进行建图，需要手动保存，更多详细信息请见[自动建图(rrt.launch) WIKI]()
+##### 使用
+```bash
+  $ roslaunch libro_model rrt.launch
+```
+#### 手动建图（slam.launch）
+#### 自动导航（navigation.launch）
