@@ -4,4 +4,4 @@ Libro 自动建图的功能主要基于 [explore_lite](http://wiki.ros.org/explo
 
 ![Automatically-scanning-map-overview](https://github.com/df-club/libro/wiki/imgs/1.1-overview.png)
 ## Architecture
-![Automatically-scanning-map-rosgraph](https://github.com/df-club/libro/wiki/imgs/1.1-rosgraph.svg)
+![Automatically-scanning-map-rosgraph](https://github.com/df-club/libro/wiki/imgs/1.1-rosgraph.png)
