@@ -11,4 +11,4 @@ $ rosdep install --from-paths src --ignore-src --rosdistro=melodic -y # ROS Melo
 $ rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y # ROS Kinetic
 $ catkin_make
 ```  
-至此，完成了环境的搭建，使用方法请见
+至此，完成了环境的搭建，使用方法请见[Libro WIKI](https://github.com/df-club/libro/wiki)
