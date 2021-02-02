@@ -6,6 +6,8 @@ Libro (Library Robot) 主要基于 ROS Melodic 开发，但是理论上可以在
 Libro 项目共含有 2 个有效包 —— libro_model 和 explore_lite（需要说明的是，libro_model 依赖 explore_lite），其中 explore_lite 引用自现有的 package [explore_lite](http://wiki.ros.org/explore_lite)，特此说明。
 ## 详细介绍（在使用如下功能之前，需要先进行[准备工作](https://github.com/df-club/libro/wiki/Get-Started)）
 ### 结构介绍
+Libro_team 主要开发了 libro_model 功能包，所以 LIBRO WIKI 仅介绍 libro_model package 的结构。
+libro_model 功能包包括 config,launch,maps,rviz,,scripts,urdf,world 文件夹，以及功能包配置文件，具体介绍请见 [LIBRO WIKI - Directory Structure](https://github.com/df-club/libro/wiki/LIBRO-WIKI---Directory-Structure)
 ### 功能介绍
 目前共有如下功能（launch 单层文件夹下的每个 launch 文件都可视为独立的功能）
 #### 自动建图（rrt.launch）
@@ -25,4 +27,8 @@ Libro 自动建图的功能主要基于gmapping开发，可以看作是自动建
 ```
 #### 自动导航（navigation.launch）
 ##### 介绍
-Libro 自动导航功能基于现有的地图（地图存放在 maps 文件夹，具体介绍请见）
+Libro 自动导航功能基于现有的地图（地图存放在 maps 文件夹，具体介绍请见 [LIBRO WIKI - Directory Structure](https://github.com/df-club/libro/wiki/LIBRO-WIKI---Directory-Structure)），使用 move_base 导航，AMCL 配合定位。当然，你需要在 RVIZ 中指定 Libro 的目标点，更多详细信息请见 [LIBRO WIKI - navigation.launch (Automatic navigation of designated target points)](https://github.com/df-club/libro/wiki/LIBRO-WIKI---navigation.launch-(Automatic-navigation-of-designated-target-points))
+##### 使用
+```bash
+  $ roslaunch libro_model navigation.launch
+```
