@@ -32,3 +32,4 @@ Libro 自动导航功能基于现有的地图（地图存放在 maps 文件夹�
 ```bash
   $ roslaunch libro_model navigation.launch
 ```
+具体使用说明请见 [LIBRO WIKI - navigation.launch (Automatic navigation of designated target points)](https://github.com/df-club/libro/wiki/LIBRO-WIKI---navigation.launch-(Automatic-navigation-of-designated-target-points))
