@@ -1,4 +1,4 @@
-# LIBRO（图书管理机器人） Wiki
+# LIBRO（图书管理机器人） WIKI
 ## 简介
 ### 支持平台
 Libro (Library Robot) 主要基于 ROS Melodic 开发，但是理论上可以在 Kinetic 上运行，因此认定 Libro 的支持平台有 **Melodic** 和 **Kinetic**。
